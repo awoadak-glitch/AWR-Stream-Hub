@@ -1,5 +1,27 @@
 [
   {
+    "id": "anime-154524",
+    "tmdb_id": 154524,
+    "imdb_id": "tt16764368",
+    "title": "Urusei Yatsura",
+    "overview": "Tokyo, Tomobiki Town. Lum, the gorgeous princess of the invading alien race of Oni is smitten with high school student Ataru Moroboshi. A dedicated womanizer, Ataru is unfazed by Lum’s fierce electric shock attacks and continues his daily hunt for pretty girls. With a host of other unique characters, including girl-next-door Shinobu, elegant shrine maiden Sakura, Lum’s best friends Oyuki, Benten, and Ran, Buddhist Monk Cherry, Ten, the little brat, heir to a wealthy family Shutaro Mendo and the masculine beauty Ryunosuke…it's a classic slapstick love comedy where anything goes!",
+    "poster": "https://image.tmdb.org/t/p/w780/zK82mkrePHoixlYzsr9mUPchBxX.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt16764368/",
+    "updated_at": "2026-12-05T18:11:07Z"
+  },
+  {
+    "id": "anime-204635",
+    "tmdb_id": 204635,
+    "imdb_id": "tt33044444",
+    "title": "Orb: On the Movements of the Earth",
+    "overview": "After learning heretical teachings about the Earth and the Sun, a child prodigy searches for his master's hidden research while evading the Inquisition.",
+    "poster": "https://image.tmdb.org/t/p/w780/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt33044444/",
+    "updated_at": "2026-12-05T18:11:06Z"
+  },
+  {
     "id": "anime-208026",
     "tmdb_id": 208026,
     "imdb_id": null,
