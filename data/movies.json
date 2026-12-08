@@ -1,5 +1,16 @@
 [
   {
+    "id": "movie-1538497",
+    "tmdb_id": 1538497,
+    "imdb_id": "tt38077943",
+    "title": "Hexed",
+    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "poster": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt38077943/",
+    "updated_at": "2026-12-08T15:58:31Z"
+  },
+  {
     "id": "movie-603",
     "tmdb_id": 603,
     "imdb_id": "tt0133093",
