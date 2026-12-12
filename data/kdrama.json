@@ -1,5 +1,16 @@
 [
   {
+    "id": "kdrama-117393",
+    "tmdb_id": 117393,
+    "imdb_id": null,
+    "title": "SJ Returns",
+    "overview": "Super Junior's VLive variety show.",
+    "poster": "https://image.tmdb.org/t/p/w780/uaYWSuFVt6CoDE4BU79R61SO5o4.jpg",
+    "kind": "kdrama",
+    "watch_url": "",
+    "updated_at": "2026-12-12T03:43:07Z"
+  },
+  {
     "id": "kdrama-127231",
     "tmdb_id": 127231,
     "imdb_id": "tt33044879",

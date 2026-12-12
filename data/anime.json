@@ -1,5 +1,16 @@
 [
   {
+    "id": "anime-34163",
+    "tmdb_id": 34163,
+    "imdb_id": "tt0081954",
+    "title": "Urusei Yatsura",
+    "overview": "The invasion of an alien race known as the Oni begins a new life for Ataru Moroboshi, a lecherous trouble-making tenth grader in the small town of Tomobiki. After unwittingly proposing to the Oni princess Lum Invader instead of his sweetheart Shinobu, Ataru becomes a conduit for aliens arriving on Earth, causing all sorts of havoc for him and his companions, not to mention his own reputation!",
+    "poster": "https://image.tmdb.org/t/p/w780/bs0Q5TMYVUTNXCPbuPBNylzqrxk.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt0081954/",
+    "updated_at": "2026-12-12T03:43:08Z"
+  },
+  {
     "id": "anime-78473",
     "tmdb_id": 78473,
     "imdb_id": "tt8528256",
