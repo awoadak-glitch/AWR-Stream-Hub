@@ -1,5 +1,38 @@
 [
   {
+    "id": "movie-1381273",
+    "tmdb_id": 1381273,
+    "imdb_id": "tt34385689",
+    "title": "Paper Tiger",
+    "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+    "poster": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt34385689/",
+    "updated_at": "2026-12-16T15:15:50Z"
+  },
+  {
+    "id": "movie-1286656",
+    "tmdb_id": 1286656,
+    "imdb_id": "tt11995650",
+    "title": "I Play Rocky",
+    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "poster": "https://image.tmdb.org/t/p/w780/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt11995650/",
+    "updated_at": "2026-12-16T15:15:46Z"
+  },
+  {
+    "id": "movie-1170608",
+    "tmdb_id": 1170608,
+    "imdb_id": "tt31378509",
+    "title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "poster": "https://image.tmdb.org/t/p/w780/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt31378509/",
+    "updated_at": "2026-12-16T15:15:45Z"
+  },
+  {
     "id": "movie-617126",
     "tmdb_id": 617126,
     "imdb_id": "tt10676052",
