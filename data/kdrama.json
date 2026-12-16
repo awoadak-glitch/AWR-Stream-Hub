@@ -1,5 +1,16 @@
 [
   {
+    "id": "kdrama-78115",
+    "tmdb_id": 78115,
+    "imdb_id": null,
+    "title": "Battle Trip",
+    "overview": "New style of traveling variety program, where MCs divide into teams and embark on trips. Afterwards, they get together in the studio to discuss their trips and determine the winner with the better traveling experience!",
+    "poster": "https://image.tmdb.org/t/p/w780/s433itleZDhRLvoBzqJf3X8Wr6v.jpg",
+    "kind": "kdrama",
+    "watch_url": "",
+    "updated_at": "2026-12-16T03:56:40Z"
+  },
+  {
     "id": "kdrama-256726",
     "tmdb_id": 256726,
     "imdb_id": "tt35685457",
