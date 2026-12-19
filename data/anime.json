@@ -1,5 +1,16 @@
 [
   {
+    "id": "anime-34660",
+    "tmdb_id": 34660,
+    "imdb_id": "tt0111056",
+    "title": "Saiyuki",
+    "overview": "Many years ago, humans and demons lived in harmony. But that unity  ended when demons started attacking humans and plotted a mission to  unleash Gyumao - an evil demon imprisoned for thousands of years. Now,  Genjo Sanzo, a rogue priest, must team up with three demons - Sha Gojyo,  Son Goku, and Cho Hakkai - and embark on a perilous journey to the west  to stop these demons from resurrecting Gyumao and restore the balance  between humans and demons on Earth.",
+    "poster": "https://image.tmdb.org/t/p/w780/xwvt1GANKwCELIXSeDdhZ2rEItQ.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt0111056/",
+    "updated_at": "2026-12-19T10:33:40Z"
+  },
+  {
     "id": "anime-112527",
     "tmdb_id": 112527,
     "imdb_id": null,
