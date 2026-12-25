@@ -1,5 +1,16 @@
 [
   {
+    "id": "movie-8871",
+    "tmdb_id": 8871,
+    "imdb_id": "tt0170016",
+    "title": "How the Grinch Stole Christmas",
+    "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+    "poster": "https://image.tmdb.org/t/p/w780/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt0170016/",
+    "updated_at": "2026-12-25T20:53:08Z"
+  },
+  {
     "id": "movie-1457866",
     "tmdb_id": 1457866,
     "imdb_id": "tt36408401",
