@@ -1,5 +1,16 @@
 [
   {
+    "id": "kdrama-76241",
+    "tmdb_id": 76241,
+    "imdb_id": "tt7825580",
+    "title": "Drama Stage",
+    "overview": "South Korean anthology series featuring one-act dramas selected from the O'PEN Drama Storyteller Exhibition.",
+    "poster": "https://image.tmdb.org/t/p/w780/rTThC8x5n8Fd0U47PZuhGULURi5.jpg",
+    "kind": "kdrama",
+    "watch_url": "https://www.playimdb.com/title/tt7825580/",
+    "updated_at": "2026-12-26T14:12:31Z"
+  },
+  {
     "id": "kdrama-64840",
     "tmdb_id": 64840,
     "imdb_id": "tt5332206",
