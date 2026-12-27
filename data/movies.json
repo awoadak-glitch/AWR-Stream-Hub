@@ -1,5 +1,27 @@
 [
   {
+    "id": "movie-562",
+    "tmdb_id": 562,
+    "imdb_id": "tt0095016",
+    "title": "Die Hard",
+    "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
+    "poster": "https://image.tmdb.org/t/p/w780/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt0095016/",
+    "updated_at": "2026-12-27T15:43:55Z"
+  },
+  {
+    "id": "movie-1562642",
+    "tmdb_id": 1562642,
+    "imdb_id": "tt38686316",
+    "title": "Ghost Soldier",
+    "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+    "poster": "https://image.tmdb.org/t/p/w780/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt38686316/",
+    "updated_at": "2026-12-27T15:43:51Z"
+  },
+  {
     "id": "movie-8871",
     "tmdb_id": 8871,
     "imdb_id": "tt0170016",
