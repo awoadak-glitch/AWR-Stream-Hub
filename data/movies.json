@@ -1,5 +1,16 @@
 [
   {
+    "id": "movie-1260649",
+    "tmdb_id": 1260649,
+    "imdb_id": "tt26735127",
+    "title": "Jumanji: Open World",
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "poster": "https://image.tmdb.org/t/p/w780/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+    "kind": "movie",
+    "watch_url": "https://www.playimdb.com/title/tt26735127/",
+    "updated_at": "2026-12-29T16:29:38Z"
+  },
+  {
     "id": "movie-562",
     "tmdb_id": 562,
     "imdb_id": "tt0095016",

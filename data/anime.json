@@ -1,5 +1,27 @@
 [
   {
+    "id": "anime-63164",
+    "tmdb_id": 63164,
+    "imdb_id": "tt0434693",
+    "title": "Sgt. Frog",
+    "overview": "Alien frogs come to take over the planet & get into all kinds of trouble while living under the roof of a small family.",
+    "poster": "https://image.tmdb.org/t/p/w780/moJbMMEEBHFxqAfPVCnomnLiW23.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt0434693/",
+    "updated_at": "2026-12-29T16:29:49Z"
+  },
+  {
+    "id": "anime-889",
+    "tmdb_id": 889,
+    "imdb_id": "tt0765491",
+    "title": "Eureka Seven",
+    "overview": "Renton Thurston desires to leave his home behind and join the mercenary group known as Gekkostate, hoping to find some adventure. When a robot crashes through Renton's garage the meeting sparks the beginning of Renton's involvement with Gekkostate as he takes off alongside the young girl Eureka as the co-pilot of the Nirvash.",
+    "poster": "https://image.tmdb.org/t/p/w780/5Hq9bEoRasVUmIOmtY8HJHqB6FH.jpg",
+    "kind": "anime",
+    "watch_url": "https://www.playimdb.com/title/tt0765491/",
+    "updated_at": "2026-12-29T16:29:49Z"
+  },
+  {
     "id": "anime-44815",
     "tmdb_id": 44815,
     "imdb_id": "tt1682200",
