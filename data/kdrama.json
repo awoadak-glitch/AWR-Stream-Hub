@@ -1,5 +1,27 @@
 [
   {
+    "id": "kdrama-117717",
+    "tmdb_id": 117717,
+    "imdb_id": null,
+    "title": "Problem Child in House",
+    "overview": "In a society that puts the spotlight on the smart guys only, there are people who do not have a grain of common sense. In this knowledge-talk show, these problematic people get locked up in a rooftop house and are allowed to go home only if they get 10 questions right.",
+    "poster": "https://image.tmdb.org/t/p/w780/bBshgkvqqGInROvibmss2TfUnU3.jpg",
+    "kind": "kdrama",
+    "watch_url": "",
+    "updated_at": "2026-12-30T17:55:44Z"
+  },
+  {
+    "id": "kdrama-77696",
+    "tmdb_id": 77696,
+    "imdb_id": "tt7865962",
+    "title": "Run BTS!",
+    "overview": "Run BTS! is a variety web series starring BTS, broadcasting intermittent for free viewing on Weverse and YouTube, was formerly offered weekly for free viewing on V LIVE.",
+    "poster": "https://image.tmdb.org/t/p/w780/xi6fnObkhQI7onZWeSB9rA80Abs.jpg",
+    "kind": "kdrama",
+    "watch_url": "https://www.playimdb.com/title/tt7865962/",
+    "updated_at": "2026-12-30T17:55:44Z"
+  },
+  {
     "id": "kdrama-79667",
     "tmdb_id": 79667,
     "imdb_id": null,
