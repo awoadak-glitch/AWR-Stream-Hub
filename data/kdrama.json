@@ -1,5 +1,38 @@
 [
   {
+    "id": "kdrama-99490",
+    "tmdb_id": 99490,
+    "imdb_id": "tt12182904",
+    "title": "Once Again",
+    "overview": "A close-knit family must find a way to help each other navigate the turbulent waters of life, love, and moving on.",
+    "poster": "https://image.tmdb.org/t/p/w780/oV3yxKG56IMQvdXzYn2GodT79rb.jpg",
+    "kind": "kdrama",
+    "watch_url": "https://www.playimdb.com/title/tt12182904/",
+    "updated_at": "2026-12-31T19:05:31Z"
+  },
+  {
+    "id": "kdrama-62424",
+    "tmdb_id": 62424,
+    "imdb_id": "tt7160988",
+    "title": "Abnormal Summit",
+    "overview": "Led by a trio of Korean celebrities, a multinational panel of men engage in mostly lighthearted debates on issues that affect Korea and beyond.",
+    "poster": "https://image.tmdb.org/t/p/w780/1WdmNZvQrporaZFwAIWY9DunzPD.jpg",
+    "kind": "kdrama",
+    "watch_url": "https://www.playimdb.com/title/tt7160988/",
+    "updated_at": "2026-12-31T19:05:31Z"
+  },
+  {
+    "id": "kdrama-90534",
+    "tmdb_id": 90534,
+    "imdb_id": null,
+    "title": "The Gentlemen's League",
+    "overview": "An amateur football reality show produced by JTBC, featuring teams made up of former athletes and celebrities and coached by former national team football players under the leadership of Ahn Jung-hwan. Throughout each season, the teams train, develop their skills, and compete in various tournaments and matches in pursuit of victory.",
+    "poster": "https://image.tmdb.org/t/p/w780/tvQHP8jMRkvIuJIVdOkXlbG8xUI.jpg",
+    "kind": "kdrama",
+    "watch_url": "",
+    "updated_at": "2026-12-31T19:05:30Z"
+  },
+  {
     "id": "kdrama-117717",
     "tmdb_id": 117717,
     "imdb_id": null,
